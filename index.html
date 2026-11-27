@@ -149,6 +149,9 @@ footer{border-top:1px solid var(--line);background:#fff}
 
 .wa{position:fixed;right:20px;bottom:20px;z-index:30;background:#25D366;color:#fff;width:60px;height:60px;border-radius:999px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px -6px rgba(37,211,102,.55);transition:transform .2s}
 .wa:hover{transform:scale(1.08);color:#fff}
+.wa{animation:waFloat 4s ease-in-out infinite}
+.wa:hover{animation-play-state:paused}
+@keyframes waFloat{0%,100%{translate:0 0;rotate:0deg}25%{translate:0 -6px;rotate:-3deg}50%{translate:0 -10px;rotate:0deg}75%{translate:0 -5px;rotate:3deg}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
