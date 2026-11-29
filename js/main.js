@@ -1,5 +1,5 @@
 // ===== CONFIGURAÇÃO: troque pelo número da Dra. (DDI+DDD+número, só dígitos) =====
-var WHATSAPP = "558588110125";
+var WHATSAPP = "5585988110125";
 var MSG = "Olá! Vim pelo site e gostaria de agendar uma consulta.";
 // ==============================================================================
 var waLink = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(MSG);
