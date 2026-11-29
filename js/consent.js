@@ -39,13 +39,14 @@ var GA_ID = "G-PS0N6DX5XZ";
   });
  }
 
- var css = ".ck-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:560px;background:#3A0E1A;color:#fff;border-radius:20px;padding:20px 22px;box-shadow:0 20px 50px -20px rgba(0,0,0,.6);font-family:'Plus Jakarta Sans',system-ui,sans-serif;display:flex;flex-direction:column;gap:14px}"
- + ".ck-bar p{margin:0;font-size:14px;line-height:1.6;color:#EBDDE0}.ck-bar strong{color:#fff;font-size:15px;display:block;margin-bottom:4px}"
- + ".ck-bar a{color:#D4B07A}.ck-row{display:flex;gap:10px;flex-wrap:wrap}"
- + ".ck-row button{flex:1 1 140px;font:inherit;font-size:15px;font-weight:700;min-height:46px;padding:10px 18px;border-radius:999px;cursor:pointer;border:1px solid #fff;background:#fff;color:#3A0E1A}"
- + ".ck-row button:focus-visible{outline:3px solid #D4B07A;outline-offset:3px}"
+ var css = ".ck-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;max-width:470px;background:#fff;color:#6A5458;border:1px solid #EDE2DF;border-radius:14px;padding:12px 14px;box-shadow:0 10px 30px -18px rgba(58,14,26,.45);font-family:'Plus Jakarta Sans',system-ui,sans-serif;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}"
+ + ".ck-bar p{margin:0;flex:1 1 230px;font-size:13px;line-height:1.5}"
+ + ".ck-bar a{color:#7A2638}.ck-row{display:flex;gap:8px;flex:none}"
+ + ".ck-row button{font:inherit;font-size:13px;font-weight:600;min-height:36px;padding:6px 16px;border-radius:999px;cursor:pointer;border:1px solid #DCCDCB;background:#fff;color:#3A0E1A;transition:background .2s,border-color .2s}"
+ + ".ck-row button:hover{background:#F6E9EC;border-color:#C98E9D}"
+ + ".ck-row button:focus-visible{outline:3px solid #7A2638;outline-offset:2px}"
  + ".ck-prefs{background:none;border:0;padding:0;font:inherit;color:#7A2638;text-decoration:underline;cursor:pointer}"
- + "@media (min-width:640px){.ck-bar{right:auto}}";
+ + "@media (min-width:640px){.ck-bar{left:20px;right:auto;bottom:20px}}";
  var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
  var bar;
@@ -54,7 +55,7 @@ var GA_ID = "G-PS0N6DX5XZ";
   if (bar) return;
   bar = document.createElement("div");
   bar.className = "ck-bar"; bar.setAttribute("role", "region"); bar.setAttribute("aria-label", "Aviso de cookies");
-  bar.innerHTML = '<p><strong>Cookies de medição</strong>Com a sua permissão, usamos o Google Analytics para entender como o site é usado (páginas vistas e cliques nos botões de contato) e melhorá-lo. Sem eles, o site funciona normalmente. <a href="/politica-de-privacidade#cookies">Saiba mais</a></p>'
+  bar.innerHTML = '<p>Usamos cookies do Google Analytics, só com a sua permissão, para melhorar o site. <a href="/politica-de-privacidade#cookies">Saiba mais</a></p>'
    + '<div class="ck-row"><button type="button" data-v="denied">Recusar</button><button type="button" data-v="granted">Aceitar</button></div>';
   bar.querySelectorAll("button").forEach(function(b){b.addEventListener("click", function(){choose(b.getAttribute("data-v"));});});
   document.body.appendChild(bar);
