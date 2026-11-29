@@ -4,9 +4,46 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dra. Ellen Caires | Endocrinologista em Fortaleza</title>
-<meta name="description" content="Endocrinologia e Metabologia: diabetes, tireoide, obesidade e saúde hormonal. Consultas presenciais em Fortaleza e online.">
+<meta name="description" content="Dra. Ellen Caires, endocrinologista em Fortaleza: diabetes, tireoide, obesidade e saúde hormonal. Consultas presenciais e online. Agende pelo WhatsApp.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1F4E8C">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Dra. Ellen Caires · Endocrinologista">
+<meta property="og:title" content="Dra. Ellen Caires | Endocrinologista em Fortaleza">
+<meta property="og:description" content="Diabetes, tireoide, obesidade e saúde hormonal. Consultas presenciais em Fortaleza e online para todo o Brasil.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/gilda-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/img/dra-ellen-caires.jpg" as="image" fetchpriority="high">
 <link rel="stylesheet" href="/fonts/fonts.css">
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"Physician",
+ "name":"Dra. Ellen Caires",
+ "description":"Endocrinologista em Fortaleza. Diabetes, tireoide, obesidade e saúde hormonal. Consultas presenciais e online.",
+ "medicalSpecialty":"Endocrine",
+ "telephone":"+55-85-98811-0125",
+ "isAcceptingNewPatients":true,
+ "address":{"@type":"PostalAddress","streetAddress":"Rua Costa Barros, 833 – Centro","addressLocality":"Fortaleza","addressRegion":"CE","postalCode":"60160-280","addressCountry":"BR"},
+ "identifier":[{"@type":"PropertyValue","propertyID":"CRM-CE","value":"14530"},{"@type":"PropertyValue","propertyID":"RQE","value":"8108"}]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"FAQPage",
+ "mainEntity":[
+  {"@type":"Question","name":"Preciso de pedido médico para agendar?","acceptedAnswer":{"@type":"Answer","text":"Não. Você pode agendar diretamente. Se tiver exames recentes ou relatórios de outros médicos, leve-os para a consulta."}},
+  {"@type":"Question","name":"A consulta online tem a mesma validade?","acceptedAnswer":{"@type":"Answer","text":"Sim. A telemedicina é regulamentada pelo CFM. Receitas e pedidos de exame são emitidos com assinatura digital. Em alguns casos, pode ser indicada uma avaliação presencial."}},
+  {"@type":"Question","name":"Vocês atendem convênio?","acceptedAnswer":{"@type":"Answer","text":"O atendimento é particular. Emitimos recibo e relatório para você solicitar reembolso ao seu plano de saúde, conforme as regras do seu contrato."}},
+  {"@type":"Question","name":"Qual é o valor da consulta?","acceptedAnswer":{"@type":"Answer","text":"Os valores e as condições de cada modalidade de atendimento são informados pelo WhatsApp, junto com os horários disponíveis."}},
+  {"@type":"Question","name":"Quanto tempo dura a consulta?","acceptedAnswer":{"@type":"Answer","text":"A primeira consulta dura em média 50 minutos, para que haja tempo de ouvir sua história com calma."}},
+  {"@type":"Question","name":"O retorno está incluso?","acceptedAnswer":{"@type":"Answer","text":"Sim. O retorno para avaliação dos exames solicitados está incluso quando acontece em até 30 dias. Os detalhes são passados no agendamento pelo WhatsApp."}}
+ ]
+}
+</script>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}.tabs{display:none!important}.panel[hidden]{display:flex!important;margin-top:32px}.qa .a{grid-template-rows:1fr!important}</style></noscript>
 <style>
 :root{--bg:#F7F9FC;--ink:#0F1E33;--muted:#4A5A70;--teal:#1F4E8C;--teal-d:#163C6E;--teal-l:#E7EFF9;--gold:#E9BC5C;--line:#DFE6EF}
 *{box-sizing:border-box}
@@ -183,11 +220,22 @@ h1 em,h2 em{font-style:normal;color:var(--teal)}
 .save{align-self:flex-start;background:#E2F3E8;color:#17603A;font-size:12px;font-weight:700;padding:5px 11px;border-radius:999px}
 .plan.feat .save{background:#2C4060;color:var(--gold)}
 .plan .btn{font-weight:800;border-radius:999px}
+
+/* ===== Acessibilidade: foco visível, pular para o conteúdo, estados ===== */
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none;transition:top .2s}
+.skip:focus{top:12px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:12px}
+.dark a:focus-visible,.cta a:focus-visible{outline-color:#fff}
+.panel[hidden]{display:none}
+.sl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+.qa h3{font:inherit;margin:0}
+[id]{scroll-margin-top:84px}
 </style>
 </head>
 <body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-<div class="topbar"><span style="font-weight:600">Agenda aberta para novos pacientes</span><span style="opacity:.85">Consultas presenciais em Fortaleza e online para todo o Brasil</span><a class="js-wa tb-cta" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+<div class="topbar"><span style="font-weight:600">Agenda aberta para novos pacientes</span><span style="opacity:.85">Consultas presenciais em Fortaleza e online para todo o Brasil</span><a class="js-wa tb-cta" data-cta="topbar" href="https://wa.me/5585988110125?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">Falar no WhatsApp</a></div>
 
 <header id="hdr">
  <div class="nav">
@@ -195,19 +243,19 @@ h1 em,h2 em{font-style:normal;color:var(--teal)}
   <nav class="links" id="links" aria-label="Principal">
    <a href="#sobre">Sobre</a><a href="#areas">Tratamentos</a><a href="#como">Como funciona</a><a href="#faq">Dúvidas</a>
   </nav>
-  <a class="btn btn-p js-wa" href="#" target="_blank" rel="noopener">Agendar consulta</a>
-  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="btn btn-p js-wa" data-cta="header" href="https://wa.me/5585988110125?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">Agendar consulta</a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="links"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
  </div>
 </header>
 
 <main id="topo">
-<section class="wrap hero" style="padding-left:24px;padding-right:24px">
+<section id="conteudo" class="wrap hero" style="padding-left:24px;padding-right:24px" tabindex="-1">
  <div class="hero-txt fade">
-  <span class="badge">CRM-CE 14530 · RQE 8108</span>
+  <span class="badge">Endocrinologista em Fortaleza · CRM-CE 14530 · RQE 8108</span>
   <h1>Seus hormônios <em>em equilíbrio</em>, com um plano feito para a sua rotina.</h1>
   <p class="lead"><strong>Diabetes, tireoide, peso e saúde hormonal</strong> tratados com escuta, exames bem indicados e <strong>acompanhamento de verdade</strong>, do primeiro encontro aos resultados.</p>
   <div class="row">
-   <a class="btn btn-p btn-lg btn-cta js-wa" href="#" target="_blank" rel="noopener">Agendar pelo WhatsApp <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   <a class="btn btn-p btn-lg btn-cta js-wa" data-cta="hero" href="https://wa.me/5585988110125?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">Agendar pelo WhatsApp <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
    <a class="btn btn-o btn-lg btn-pill" href="#como">Como funciona</a>
   </div>
   <div class="trust">
@@ -217,7 +265,7 @@ h1 em,h2 em{font-style:normal;color:var(--teal)}
   </div>
  </div>
  <div class="hero-img">
-  <img src="img/dra-ellen-caires.jpg" alt="Dra. Ellen Caires, endocrinologista em Fortaleza" width="640" height="640" style="display:block;width:100%;aspect-ratio:4/5;max-height:560px;object-fit:cover;border-radius:28px;background:#E3ECF7">
+  <img src="img/dra-ellen-caires.jpg" alt="Dra. Ellen Caires, endocrinologista em Fortaleza" width="640" height="640" fetchpriority="high" decoding="async" style="display:block;width:100%;aspect-ratio:4/5;max-height:560px;object-fit:cover;border-radius:28px;background:#E3ECF7">
   <div class="float f1"><span class="ic"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M16 3v4M8 3v4M3 11h18"/></svg></span><span style="font-size:13px;color:#4A5A70;line-height:1.35"><strong style="color:#0F1E33;font-size:15px;display:block">Horário de atendimento</strong>Por agendamento</span></div>
   <div class="float f2"><strong>Presencial + online</strong>Fortaleza e todo o Brasil</div>
  </div>
@@ -243,14 +291,92 @@ h1 em,h2 em{font-style:normal;color:var(--teal)}
 <section id="areas" class="band">
  <div class="wrap sec reveal">
   <div class="head"><span class="eyebrow">Como posso te ajudar</span><h2 class="h2">Escolha o que mais se parece com o <em>seu momento</em></h2></div>
-  <div class="tabs" role="tablist" aria-label="Áreas de tratamento" id="tabs"></div>
-  <div class="panel fade" id="panel" role="tabpanel">
-   <div style="display:flex;flex-direction:column;gap:0;padding:8px 0">
-    <h3 id="pTitle"></h3>
-    <p class="lead" id="pText"></p>
-    <a class="btn btn-p js-wa" href="#" target="_blank" rel="noopener" style="align-self:flex-start;margin-top:24px">Quero avaliar meu caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <div class="tabs" role="tablist" aria-label="Áreas de tratamento" id="tabs">
+   <button type="button" class="tab" role="tab" id="tab-diabetes" aria-controls="p-diabetes" aria-selected="true">Diabetes</button>
+   <button type="button" class="tab" role="tab" id="tab-tireoide" aria-controls="p-tireoide" aria-selected="false" tabindex="-1">Tireoide</button>
+   <button type="button" class="tab" role="tab" id="tab-peso" aria-controls="p-peso" aria-selected="false" tabindex="-1">Obesidade e peso</button>
+   <button type="button" class="tab" role="tab" id="tab-hormonios" aria-controls="p-hormonios" aria-selected="false" tabindex="-1">Saúde hormonal</button>
+   <button type="button" class="tab" role="tab" id="tab-metab" aria-controls="p-metab" aria-selected="false" tabindex="-1">Metabolismo</button>
+  </div>
+
+  <div class="panel" id="p-diabetes" role="tabpanel" aria-labelledby="tab-diabetes" tabindex="0">
+   <div style="display:flex;flex-direction:column;padding:8px 0">
+    <h3>Diabetes e pré-diabetes</h3>
+    <p class="lead">Controle da glicemia com metas realistas, ajuste de medicações e orientação prática para alimentação e atividade física, sempre pensando na prevenção de complicações.</p>
+    <a class="btn btn-p js-wa" data-cta="areas" data-area="diabetes" href="https://wa.me/5585988110125?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" style="align-self:flex-start;margin-top:24px">Quero avaliar meu caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
    </div>
-   <div class="signs"><strong style="font-size:15px">Sinais comuns que trazem pacientes ao consultório</strong><div id="pItems" style="display:flex;flex-direction:column;gap:14px"></div></div>
+   <div class="signs"><strong style="font-size:15px">Sinais comuns que trazem pacientes ao consultório</strong>
+    <ul class="sl">
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Glicemia ou hemoglobina glicada alteradas nos exames</span></li>
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Sede e vontade de urinar com frequência</span></li>
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Diagnóstico recente e dúvidas sobre o tratamento</span></li>
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Dificuldade em manter o diabetes controlado</span></li>
+    </ul>
+   </div>
+  </div>
+
+  <div class="panel" id="p-tireoide" role="tabpanel" aria-labelledby="tab-tireoide" tabindex="0" hidden>
+   <div style="display:flex;flex-direction:column;padding:8px 0">
+    <h3>Doenças da tireoide</h3>
+    <p class="lead">Avaliação de hipotireoidismo, hipertireoidismo e nódulos, com interpretação cuidadosa de exames e ultrassom e ajuste fino da medicação.</p>
+    <a class="btn btn-p js-wa" data-cta="areas" data-area="tireoide" href="https://wa.me/5585988110125?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" style="align-self:flex-start;margin-top:24px">Quero avaliar meu caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   </div>
+   <div class="signs"><strong style="font-size:15px">Sinais comuns que trazem pacientes ao consultório</strong>
+    <ul class="sl">
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Cansaço persistente, sono e lentidão</span></li>
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Palpitações, ansiedade ou perda de peso sem explicação</span></li>
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Nódulo encontrado em ultrassom</span></li>
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>TSH ou T4 alterados</span></li>
+    </ul>
+   </div>
+  </div>
+
+  <div class="panel" id="p-peso" role="tabpanel" aria-labelledby="tab-peso" tabindex="0" hidden>
+   <div style="display:flex;flex-direction:column;padding:8px 0">
+    <h3>Obesidade e controle de peso</h3>
+    <p class="lead">Tratamento da obesidade como doença crônica: investigação de causas, plano individual e, quando indicado, medicações modernas com acompanhamento próximo.</p>
+    <a class="btn btn-p js-wa" data-cta="areas" data-area="obesidade e controle de peso" href="https://wa.me/5585988110125?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" style="align-self:flex-start;margin-top:24px">Quero avaliar meu caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   </div>
+   <div class="signs"><strong style="font-size:15px">Sinais comuns que trazem pacientes ao consultório</strong>
+    <ul class="sl">
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Dificuldade em perder peso apesar das tentativas</span></li>
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Efeito sanfona</span></li>
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Gordura abdominal e alterações de colesterol</span></li>
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Interesse em tratamento com acompanhamento médico</span></li>
+    </ul>
+   </div>
+  </div>
+
+  <div class="panel" id="p-hormonios" role="tabpanel" aria-labelledby="tab-hormonios" tabindex="0" hidden>
+   <div style="display:flex;flex-direction:column;padding:8px 0">
+    <h3>Saúde hormonal feminina e masculina</h3>
+    <p class="lead">Investigação e tratamento de alterações hormonais em diferentes fases da vida, incluindo síndrome dos ovários policísticos, menopausa e baixa testosterona.</p>
+    <a class="btn btn-p js-wa" data-cta="areas" data-area="saúde hormonal" href="https://wa.me/5585988110125?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" style="align-self:flex-start;margin-top:24px">Quero avaliar meu caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   </div>
+   <div class="signs"><strong style="font-size:15px">Sinais comuns que trazem pacientes ao consultório</strong>
+    <ul class="sl">
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Ciclos irregulares ou acne e pelos em excesso</span></li>
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Sintomas da menopausa</span></li>
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Queda de libido e de energia</span></li>
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Exames hormonais alterados</span></li>
+    </ul>
+   </div>
+  </div>
+
+  <div class="panel" id="p-metab" role="tabpanel" aria-labelledby="tab-metab" tabindex="0" hidden>
+   <div style="display:flex;flex-direction:column;padding:8px 0">
+    <h3>Colesterol, osteoporose e metabolismo</h3>
+    <p class="lead">Prevenção e tratamento de dislipidemias, osteoporose e outras alterações metabólicas que afetam a saúde a longo prazo.</p>
+    <a class="btn btn-p js-wa" data-cta="areas" data-area="colesterol, osteoporose e metabolismo" href="https://wa.me/5585988110125?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" style="align-self:flex-start;margin-top:24px">Quero avaliar meu caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   </div>
+   <div class="signs"><strong style="font-size:15px">Sinais comuns que trazem pacientes ao consultório</strong>
+    <ul class="sl">
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Colesterol ou triglicerídeos altos</span></li>
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Densitometria com perda de massa óssea</span></li>
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Vitamina D baixa</span></li>
+     <li class="sign"><svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Histórico familiar de doenças metabólicas</span></li>
+    </ul>
+   </div>
   </div>
  </div>
 </section>
@@ -258,7 +384,7 @@ h1 em,h2 em{font-style:normal;color:var(--teal)}
 <section id="como" class="wrap sec reveal">
  <div class="head"><span class="eyebrow">Passo a passo</span><h2 class="h2">Do agendamento ao resultado, <em>sem complicação</em></h2></div>
  <div class="grid">
-  <div class="card lift"><span class="num">1</span><h3 style="font-size:19px">Agende online</h3><p>Escolha presencial ou online e o melhor horário, direto pelo WhatsApp ou pela agenda.</p></div>
+  <div class="card lift"><span class="num">1</span><h3 style="font-size:19px">Agende pelo WhatsApp</h3><p>Escolha presencial ou online e o melhor horário, direto pelo WhatsApp. A equipe confirma valores e disponibilidade.</p></div>
   <div class="card lift"><span class="num">2</span><h3 style="font-size:19px">Consulta completa</h3><p>Escuta sem pressa, revisão do histórico e dos exames que você já tem, e exame físico.</p></div>
   <div class="card lift"><span class="num">3</span><h3 style="font-size:19px">Plano personalizado</h3><p>Você sai com orientações por escrito, metas claras e só os exames realmente necessários.</p></div>
   <div class="card lift"><span class="num">4</span><h3 style="font-size:19px">Acompanhamento</h3><p>Retornos programados e ajustes no tratamento conforme a sua evolução.</p></div>
@@ -275,24 +401,33 @@ h1 em,h2 em{font-style:normal;color:var(--teal)}
   </div>
   <div class="calc">
    <div class="row" style="gap:14px">
-    <label>Peso (kg)<input id="peso" type="number" inputmode="decimal" placeholder="Ex.: 72" min="1"></label>
-    <label>Altura (cm)<input id="alt" type="number" inputmode="decimal" placeholder="Ex.: 168" min="1"></label>
+    <label>Peso (kg)<input id="peso" type="number" inputmode="decimal" placeholder="Ex.: 72" min="1" max="400" step="0.1" autocomplete="off"></label>
+    <label>Altura (cm)<input id="alt" type="number" inputmode="decimal" placeholder="Ex.: 168" min="50" max="250" step="1" autocomplete="off"></label>
    </div>
    <div class="res" aria-live="polite"><span><span style="font-size:13px;color:var(--muted);font-weight:600">Seu IMC</span><strong id="imc">—</strong></span><span class="pill" id="imcL">Preencha os campos</span></div>
-   <a class="btn btn-p js-wa" href="#" target="_blank" rel="noopener">Quero uma avaliação completa</a>
+   <p style="font-size:13px;color:var(--muted);line-height:1.5;margin:-4px 0 0">O cálculo é feito só no seu aparelho. Nenhum dado é enviado.</p>
+   <a class="btn btn-p js-wa" data-cta="imc" href="https://wa.me/5585988110125?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">Quero uma avaliação completa</a>
   </div>
  </div>
 </section>
 
 <section id="faq" class="faq sec reveal">
  <div class="head c"><span class="eyebrow">Dúvidas frequentes</span><h2 class="h2">Antes de agendar</h2></div>
- <div class="list" id="faqList"></div>
+ <div class="list" id="faqList">
+  <div class="qa open"><h3><button type="button" id="q1" aria-expanded="true" aria-controls="a1"><span>Preciso de pedido médico para agendar?</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></h3><div class="a" id="a1" role="region" aria-labelledby="q1"><div><p>Não. Você pode agendar diretamente. Se tiver exames recentes ou relatórios de outros médicos, leve-os para a consulta.</p></div></div></div>
+  <div class="qa"><h3><button type="button" id="q2" aria-expanded="false" aria-controls="a2"><span>A consulta online tem a mesma validade?</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></h3><div class="a" id="a2" role="region" aria-labelledby="q2"><div><p>Sim. A telemedicina é regulamentada pelo CFM. Receitas e pedidos de exame são emitidos com assinatura digital. Em alguns casos, pode ser indicada uma avaliação presencial.</p></div></div></div>
+  <div class="qa"><h3><button type="button" id="q3" aria-expanded="false" aria-controls="a3"><span>Vocês atendem convênio?</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></h3><div class="a" id="a3" role="region" aria-labelledby="q3"><div><p>O atendimento é particular. Emitimos recibo e relatório para você solicitar reembolso ao seu plano de saúde, conforme as regras do seu contrato.</p></div></div></div>
+  <div class="qa"><h3><button type="button" id="q4" aria-expanded="false" aria-controls="a4"><span>Qual é o valor da consulta?</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></h3><div class="a" id="a4" role="region" aria-labelledby="q4"><div><p>Os valores e as condições de cada modalidade de atendimento são informados pelo WhatsApp, junto com os horários disponíveis. É só tocar em "Agendar pelo WhatsApp" que a equipe responde com tudo o que você precisa.</p></div></div></div>
+  <div class="qa"><h3><button type="button" id="q5" aria-expanded="false" aria-controls="a5"><span>Quanto tempo dura a consulta?</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></h3><div class="a" id="a5" role="region" aria-labelledby="q5"><div><p>A primeira consulta dura em média 50 minutos, para que haja tempo de ouvir sua história com calma.</p></div></div></div>
+  <div class="qa"><h3><button type="button" id="q6" aria-expanded="false" aria-controls="a6"><span>O retorno está incluso?</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></h3><div class="a" id="a6" role="region" aria-labelledby="q6"><div><p>Sim. O retorno para avaliação dos exames solicitados está incluso quando acontece em até 30 dias. Os detalhes são passados no agendamento pelo WhatsApp.</p></div></div></div>
+ </div>
+ <a class="btn btn-p btn-pill js-wa" data-cta="faq" href="https://wa.me/5585988110125?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" style="align-self:center">Tenho outra dúvida: falar no WhatsApp</a>
 </section>
 
 <section class="wrap" style="padding-bottom:80px">
  <div class="cta reveal">
   <div><h2>Dê o primeiro passo para se sentir <em>bem de novo</em>.</h2><p><strong style="color:#FFFFFF">Consulte valores, horários e formas de atendimento pelo WhatsApp.</strong> Respondemos com todas as informações para você agendar.</p></div>
-  <div class="row"><a class="btn btn-lg btn-cta w js-wa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Agendar pelo WhatsApp</a><a class="btn btn-lg btn-pill t" href="tel:+5585988110125">(85) 98811-0125</a></div>
+  <div class="row"><a class="btn btn-lg btn-cta w js-wa" data-cta="cta-final" href="https://wa.me/5585988110125?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Agendar pelo WhatsApp</a><a class="btn btn-lg btn-pill t" data-cta="telefone" href="tel:+5585988110125" aria-label="Ligar para (85) 98811-0125">(85) 98811-0125</a></div>
  </div>
 </section>
 </main>
@@ -301,13 +436,14 @@ h1 em,h2 em{font-style:normal;color:var(--teal)}
  <div class="wrap foot">
   <div><img src="img/logo-completa.svg" alt="Dra. Ellen Caires, Endocrinologista" width="224" height="100" loading="lazy" style="display:block;height:100px;width:auto;margin-bottom:12px">CRM-CE 14530 · RQE 8108</div>
   <div><strong>Consultório</strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Costa+Barros+833+Centro+Fortaleza+CE+60160-280" target="_blank" rel="noopener">Rua Costa Barros, 833 – Centro<br>Fortaleza – CE, 60160-280</a><br>Atendimento por agendamento</div>
-  <div><strong>Contato</strong>WhatsApp e telefone: <a class="js-wa" href="#" target="_blank" rel="noopener">(85) 98811-0125</a><br><a href="#topo">Voltar ao topo</a></div>
+  <div><strong>Contato</strong>WhatsApp: <a class="js-wa" data-cta="rodape" href="https://wa.me/5585988110125?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">(85) 98811-0125</a><br>Telefone: <a data-cta="telefone-rodape" href="tel:+5585988110125">(85) 98811-0125</a><br><a href="#topo">Voltar ao topo</a></div>
  </div>
- <p class="disc">Conteúdo informativo; não substitui consulta médica. · <a href="/politica-de-privacidade">Política de privacidade</a></p>
+ <p class="disc">Conteúdo informativo; não substitui consulta médica. · <a href="/politica-de-privacidade">Política de privacidade</a><span class="js-cookie-prefs" hidden> · <button type="button" class="ck-prefs">Preferências de cookies</button></span></p>
 </footer>
 
-<a class="wa js-wa" href="#" target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+<a class="wa js-wa" data-cta="flutuante" href="https://wa.me/5585988110125?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp (abre em nova aba)"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
 
+<script src="/js/consent.js" defer></script>
 <script src="/js/main.js" defer></script>
 </body>
 </html>

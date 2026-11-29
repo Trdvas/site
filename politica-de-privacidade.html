@@ -11,6 +11,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:#F7F9FC;color:#0F1E33;font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.7}
 a{color:#1F4E8C}
+.ck-prefs{background:none;border:0;padding:0;font:inherit;color:#1F4E8C;text-decoration:underline;cursor:pointer}
 header{background:#FFFFFF;border-bottom:1px solid #DFE6EF}
 .wrap{max-width:780px;margin:0 auto;padding:0 24px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;flex-wrap:wrap}
@@ -27,7 +28,7 @@ footer{border-top:1px solid #DFE6EF;margin-top:72px;padding:28px 0;font-size:14p
 </head>
 <body>
 <header><div class="wrap top">
-<a class="brand" href="/" aria-label="Dra. Ellen Caires – voltar ao site"><img src="/img/logo-monograma.svg" alt="" style="height:40px;width:auto"><img src="/img/logo-nome.svg" alt="Dra. Ellen Caires, Endocrinologista" style="height:32px;width:auto"></a>
+<a class="brand" href="/" aria-label="Dra. Ellen Caires – voltar ao site"><img src="/img/logo-monograma.svg" alt="" width="31" height="40" style="height:40px;width:auto"><img src="/img/logo-nome.svg" alt="Dra. Ellen Caires, Endocrinologista" width="166" height="32" style="height:32px;width:auto"></a>
 <a href="/">← Voltar ao site</a>
 </div></header>
 
@@ -37,7 +38,7 @@ footer{border-top:1px solid #DFE6EF;margin-top:72px;padding:28px 0;font-size:14p
 
 <p>Esta política explica como o site da <strong>Dra. Ellen Caires</strong>, endocrinologista em Fortaleza, trata os dados de quem o visita, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, LGPD).</p>
 
-<p class="note"><strong>Em resumo:</strong> este site não tem cadastro, formulário nem cookies de rastreamento. A calculadora de IMC funciona apenas no seu aparelho: o peso e a altura digitados não são enviados nem armazenados.</p>
+<p class="note"><strong>Em resumo:</strong> este site não tem cadastro nem formulário. Cookies de medição (Google Analytics) só são usados <strong>se você aceitar</strong> no aviso de cookies, e você pode mudar de ideia quando quiser. A calculadora de IMC funciona apenas no seu aparelho: o peso e a altura digitados não são enviados nem armazenados.</p>
 
 <h2>1. Quem é a responsável</h2>
 <p>A controladora dos dados é a Dra. Ellen Caires, com consultório na Rua Costa Barros, 833, Centro, Fortaleza – CE, 60160-280. Para assuntos de privacidade, entre em contato pelo telefone ou WhatsApp <a href="tel:+5585988110125">(85) 98811-0125</a>.</p>
@@ -46,37 +47,50 @@ footer{border-top:1px solid #DFE6EF;margin-top:72px;padding:28px 0;font-size:14p
 <ul>
 <li><strong>Dados técnicos de acesso:</strong> a hospedagem (Vercel) registra automaticamente dados como endereço IP, data e hora do acesso e tipo de navegador, para manter o site funcionando e seguro.</li>
 <li><strong>Calculadora de IMC:</strong> o cálculo é feito no seu navegador. Nenhum dado digitado sai do seu aparelho.</li>
+<li><strong>Dados de navegação, somente com o seu consentimento:</strong> veja a seção 3.</li>
 </ul>
-<p>Não usamos Google Analytics, Meta Pixel ou ferramentas de publicidade. As fontes e todos os arquivos do site são servidos pelo próprio site, sem envio de dados a terceiros.</p>
+<p>Não usamos Meta Pixel nem ferramentas de publicidade. As fontes e os arquivos do site são servidos pelo próprio site.</p>
 
-<h2>3. Contato pelo WhatsApp ou telefone</h2>
+<h2 id="cookies">3. Cookies e Google Analytics</h2>
+<p>Ao entrar no site, você vê um aviso de cookies com os botões <strong>Aceitar</strong> e <strong>Recusar</strong>. Nenhum cookie de medição é gravado e nenhum dado é enviado ao Google antes da sua escolha.</p>
+<p>Se você aceitar, usamos o <strong>Google Analytics 4</strong> (Google LLC) para entender como o site é usado: páginas visitadas, tempo de navegação, tipo de aparelho e navegador, cidade aproximada, origem da visita e cliques nos botões de WhatsApp e telefone. O objetivo é melhorar o site e a forma de atendimento. Os sinais de publicidade e de personalização de anúncios ficam desativados.</p>
+<ul>
+<li><strong>_ga</strong>: distingue visitantes de forma pseudônima. Validade: até 2 anos.</li>
+<li><strong>_ga_&lt;ID&gt;</strong>: mantém o estado da sessão. Validade: até 2 anos.</li>
+</ul>
+<p>Os dados de navegação ficam guardados no Google Analytics por até 14 meses. O Google pode processá-los em servidores fora do Brasil, com as garantias previstas na LGPD para transferência internacional.</p>
+<p>Sua escolha fica salva apenas no seu navegador por 12 meses. Para mudar, use o botão <button type="button" class="ck-prefs js-cookie-prefs" hidden>Preferências de cookies</button><span class="js-cookie-prefs-alt">"Preferências de cookies"</span> no rodapé do site. Ao recusar depois de ter aceitado, os cookies do Google Analytics são apagados. Você também pode apagar os cookies nas configurações do seu navegador.</p>
+
+<h2>4. Contato pelo WhatsApp ou telefone</h2>
 <p>Ao tocar em um botão de agendamento, você é levado ao WhatsApp, um serviço da Meta com sua própria política de privacidade. As informações que você decidir enviar (como nome, telefone e o motivo da consulta) são usadas apenas para <strong>agendar e organizar o seu atendimento</strong>.</p>
 <p>Informações sobre saúde são <strong>dados sensíveis</strong> pela LGPD. Por isso, pedimos que você compartilhe pelo WhatsApp apenas o necessário para o agendamento. Os assuntos clínicos são tratados na consulta e registrados no prontuário, que segue o sigilo médico e as normas do Conselho Federal de Medicina.</p>
 
-<h2>4. Para que os dados são usados</h2>
+<h2>5. Para que os dados são usados</h2>
 <ul>
 <li>Agendar, confirmar e remarcar consultas;</li>
 <li>Prestar o atendimento médico solicitado;</li>
-<li>Manter o site seguro e funcionando.</li>
+<li>Manter o site seguro e funcionando;</li>
+<li>Medir o uso do site para melhorá-lo, apenas com o seu consentimento.</li>
 </ul>
-<p>As bases legais são a <strong>execução de contrato</strong> e seus procedimentos preliminares, a <strong>tutela da saúde</strong> por profissional de saúde e o <strong>legítimo interesse</strong>, este último para a segurança do site.</p>
+<p>As bases legais são a <strong>execução de contrato</strong> e seus procedimentos preliminares, a <strong>tutela da saúde</strong> por profissional de saúde o <strong>legítimo interesse</strong>, para a segurança do site, e o <strong>consentimento</strong>, para os cookies de medição.</p>
 
-<h2>5. Compartilhamento</h2>
-<p>Os dados não são vendidos nem cedidos para fins comerciais. Eles passam apenas pelos serviços necessários ao funcionamento: a hospedagem do site e o WhatsApp.</p>
+<h2>6. Compartilhamento</h2>
+<p>Os dados não são vendidos nem cedidos para fins comerciais. Eles passam apenas pelos serviços necessários ao funcionamento: a hospedagem do site, o WhatsApp e, se você aceitar os cookies, o Google Analytics.</p>
 
-<h2>6. Por quanto tempo são guardados</h2>
+<h2>7. Por quanto tempo são guardados</h2>
 <p>Mensagens de agendamento são mantidas pelo tempo necessário para organizar o atendimento. O prontuário médico é guardado pelo prazo exigido pela legislação e pelas normas do CFM.</p>
 
-<h2>7. Seus direitos</h2>
+<h2>8. Seus direitos</h2>
 <p>Você pode pedir a qualquer momento para <strong>confirmar, acessar, corrigir, excluir ou receber uma cópia</strong> dos seus dados, além de tirar dúvidas sobre o tratamento, pelo contato acima. Também é possível reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
 
-<h2>8. Segurança</h2>
+<h2>9. Segurança</h2>
 <p>O site usa conexão criptografada (HTTPS) e cabeçalhos de segurança que bloqueiam conteúdo de origens não autorizadas.</p>
 
-<h2>9. Alterações</h2>
+<h2>10. Alterações</h2>
 <p>Esta política pode ser atualizada. A data no topo da página indica sempre a versão mais recente.</p>
 </main>
 
 <footer><div class="wrap">Dra. Ellen Caires · Endocrinologia e Metabologia · Rua Costa Barros, 833 – Centro, Fortaleza – CE</div></footer>
+<script src="/js/consent.js" defer></script>
 </body>
 </html>

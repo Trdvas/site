@@ -1,70 +1,95 @@
-// ===== CONFIGURAÇÃO: troque pelo número da Dra. (DDI+DDD+número, só dígitos) =====
+// ===== CONFIGURAÇÃO: número da Dra. (DDI+DDD+número, só dígitos) =====
 var WHATSAPP = "5585988110125";
 var MSG = "Olá! Vim pelo site e gostaria de agendar uma consulta.";
-// ==============================================================================
-var waLink = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(MSG);
-document.querySelectorAll(".js-wa").forEach(function(a){a.href = waLink;});
+// ======================================================================
+// Os links já funcionam sem JavaScript (href fixo no HTML). Aqui eles só
+// ganham a mensagem específica da área escolhida (data-area).
+function waLink(msg){return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msg);}
+document.querySelectorAll(".js-wa").forEach(function(a){
+ var area = a.getAttribute("data-area");
+ a.href = waLink(area ? "Olá! Vim pelo site e gostaria de agendar uma consulta sobre " + area + "." : MSG);
+});
 
-var CK = '<svg class="ck" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="STROKE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+// Medição de conversões: cada clique em CTA vira um evento.
+// Só é enviado ao Google Analytics se a pessoa aceitou os cookies (ver consent.js);
+// sem consentimento, window.gtag não existe e nada sai do navegador.
+document.querySelectorAll("[data-cta]").forEach(function(a){
+ a.addEventListener("click", function(){
+  if (typeof window.gtag !== "function") return;
+  var tel = a.getAttribute("href").indexOf("tel:") === 0;
+  window.gtag("event", tel ? "phone_click" : "whatsapp_click", {cta_location: a.getAttribute("data-cta"), cta_area: a.getAttribute("data-area") || "", transport_type: "beacon"});
+ });
+});
 
 // Header + menu mobile
-var hdr=document.getElementById("hdr"), links=document.getElementById("links"), burger=document.getElementById("burger");
-addEventListener("scroll",function(){hdr.classList.toggle("scrolled",scrollY>10);},{passive:true});
-burger.addEventListener("click",function(){var o=links.classList.toggle("open");burger.setAttribute("aria-expanded",o);});
-links.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){links.classList.remove("open");burger.setAttribute("aria-expanded","false");});});
+var hdr = document.getElementById("hdr"), links = document.getElementById("links"), burger = document.getElementById("burger");
+addEventListener("scroll", function(){hdr.classList.toggle("scrolled", scrollY > 10);}, {passive:true});
+function closeMenu(){links.classList.remove("open"); burger.setAttribute("aria-expanded","false"); burger.setAttribute("aria-label","Abrir menu");}
+burger.addEventListener("click", function(){
+ var o = links.classList.toggle("open");
+ burger.setAttribute("aria-expanded", o);
+ burger.setAttribute("aria-label", o ? "Fechar menu" : "Abrir menu");
+});
+links.querySelectorAll("a").forEach(function(a){a.addEventListener("click", closeMenu);});
+addEventListener("keydown", function(e){if(e.key === "Escape" && links.classList.contains("open")){closeMenu(); burger.focus();}});
 
 // Animação ao rolar
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.12});
-document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});
-
-// Abas
-var TABS=[
- {id:"diabetes",label:"Diabetes",title:"Diabetes e pré-diabetes",text:"Controle da glicemia com metas realistas, ajuste de medicações e orientação prática para alimentação e atividade física, sempre pensando na prevenção de complicações.",items:["Glicemia ou hemoglobina glicada alteradas nos exames","Sede e vontade de urinar com frequência","Diagnóstico recente e dúvidas sobre o tratamento","Dificuldade em manter o diabetes controlado"]},
- {id:"tireoide",label:"Tireoide",title:"Doenças da tireoide",text:"Avaliação de hipotireoidismo, hipertireoidismo e nódulos, com interpretação cuidadosa de exames e ultrassom e ajuste fino da medicação.",items:["Cansaço persistente, sono e lentidão","Palpitações, ansiedade ou perda de peso sem explicação","Nódulo encontrado em ultrassom","TSH ou T4 alterados"]},
- {id:"peso",label:"Obesidade e peso",title:"Obesidade e controle de peso",text:"Tratamento da obesidade como doença crônica: investigação de causas, plano individual e, quando indicado, medicações modernas com acompanhamento próximo.",items:["Dificuldade em perder peso apesar das tentativas","Efeito sanfona","Gordura abdominal e alterações de colesterol","Interesse em tratamento com acompanhamento médico"]},
- {id:"hormonios",label:"Saúde hormonal",title:"Saúde hormonal feminina e masculina",text:"Investigação e tratamento de alterações hormonais em diferentes fases da vida, incluindo síndrome dos ovários policísticos, menopausa e baixa testosterona.",items:["Ciclos irregulares ou acne e pelos em excesso","Sintomas da menopausa","Queda de libido e de energia","Exames hormonais alterados"]},
- {id:"metab",label:"Metabolismo",title:"Colesterol, osteoporose e metabolismo",text:"Prevenção e tratamento de dislipidemias, osteoporose e outras alterações metabólicas que afetam a saúde a longo prazo.",items:["Colesterol ou triglicerídeos altos","Densitometria com perda de massa óssea","Vitamina D baixa","Histórico familiar de doenças metabólicas"]}
-];
-var tabsEl=document.getElementById("tabs"), panel=document.getElementById("panel");
-function showTab(id){
- TABS.forEach(function(t){document.getElementById("tab-"+t.id).setAttribute("aria-selected",t.id===id);});
- var t=TABS.find(function(x){return x.id===id;});
- document.getElementById("pTitle").textContent=t.title;
- document.getElementById("pText").textContent=t.text;
- document.getElementById("pItems").innerHTML=t.items.map(function(s){return '<div class="sign">'+CK.replace("STROKE","#1F4E8C")+'<span>'+esc(s)+'</span></div>';}).join("");
- panel.classList.remove("fade");void panel.offsetWidth;panel.classList.add("fade");
+if ("IntersectionObserver" in window) {
+ var io = new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in"); io.unobserve(e.target);}});}, {threshold:.12});
+ document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});
+} else {
+ document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("in");});
 }
-TABS.forEach(function(t){var b=document.createElement("button");b.className="tab";b.id="tab-"+t.id;b.setAttribute("role","tab");b.textContent=t.label;b.onclick=function(){showTab(t.id);};tabsEl.appendChild(b);});
-showTab("diabetes");
 
-// IMC
-var peso=document.getElementById("peso"), alt=document.getElementById("alt"), out=document.getElementById("imc"), lab=document.getElementById("imcL");
+// Abas (padrão WAI-ARIA: clique, setas, Home/End)
+var tabs = [].slice.call(document.querySelectorAll('#tabs [role="tab"]'));
+function showTab(tab, focus){
+ tabs.forEach(function(b){
+  var on = b === tab, p = document.getElementById(b.getAttribute("aria-controls"));
+  b.setAttribute("aria-selected", on);
+  b.tabIndex = on ? 0 : -1;
+  p.hidden = !on;
+  if (on) {p.classList.remove("fade"); void p.offsetWidth; p.classList.add("fade");}
+ });
+ if (focus) tab.focus();
+}
+tabs.forEach(function(b, i){
+ b.addEventListener("click", function(){showTab(b);});
+ b.addEventListener("keydown", function(e){
+  var n = null, L = tabs.length;
+  if (e.key === "ArrowRight") n = tabs[(i + 1) % L];
+  else if (e.key === "ArrowLeft") n = tabs[(i - 1 + L) % L];
+  else if (e.key === "Home") n = tabs[0];
+  else if (e.key === "End") n = tabs[L - 1];
+  if (n) {e.preventDefault(); showTab(n, true);}
+ });
+});
+
+// IMC (calculado só no navegador)
+var peso = document.getElementById("peso"), alt = document.getElementById("alt"), out = document.getElementById("imc"), lab = document.getElementById("imcL");
 function calc(){
- var kg=parseFloat(peso.value), cm=parseFloat(alt.value);
- var txt="Preencha os campos", bg="#E9EEF5", fg="#34445A", v="—";
- if(kg>0&&cm>50){var x=kg/Math.pow(cm/100,2);v=x.toFixed(1).replace(".",",");
-  if(x<18.5){txt="Abaixo do peso";bg="#E4ECF7";fg="#1F4A7A";}
-  else if(x<25){txt="Peso adequado";bg="#DDF0E6";fg="#1E5B3A";}
-  else if(x<30){txt="Sobrepeso";bg="#FBEFD6";fg="#7A4E0B";}
-  else{txt="Obesidade";bg="#FBE3D6";fg="#8A3410";}}
- out.textContent=v;lab.textContent=txt;lab.style.background=bg;lab.style.color=fg;
+ var kg = parseFloat(String(peso.value).replace(",", ".")), cm = parseFloat(String(alt.value).replace(",", "."));
+ var txt = "Preencha os campos", bg = "#E9EEF5", fg = "#34445A", v = "—";
+ if (kg > 0 && kg <= 400 && cm >= 50 && cm <= 250) {
+  var x = kg / Math.pow(cm / 100, 2); v = x.toFixed(1).replace(".", ",");
+  if (x < 18.5) {txt = "Abaixo do peso"; bg = "#E4ECF7"; fg = "#1F4A7A";}
+  else if (x < 25) {txt = "Peso adequado"; bg = "#DDF0E6"; fg = "#1E5B3A";}
+  else if (x < 30) {txt = "Sobrepeso"; bg = "#FBEFD6"; fg = "#7A4E0B";}
+  else {txt = "Obesidade"; bg = "#FBE3D6"; fg = "#8A3410";}
+ } else if (peso.value && alt.value) {
+  txt = "Confira os valores";
+ }
+ out.textContent = v; lab.textContent = txt; lab.style.background = bg; lab.style.color = fg;
 }
-peso.addEventListener("input",calc);alt.addEventListener("input",calc);
+peso.addEventListener("input", calc); alt.addEventListener("input", calc);
 
-// FAQ
-var FAQ=[
- ["Preciso de pedido médico para agendar?","Não. Você pode agendar diretamente. Se tiver exames recentes ou relatórios de outros médicos, leve-os para a consulta."],
- ["A consulta online tem a mesma validade?","Sim. A telemedicina é regulamentada pelo CFM. Receitas e pedidos de exame são emitidos com assinatura digital. Em alguns casos, pode ser indicada uma avaliação presencial."],
- ["Vocês atendem convênio?","O atendimento é particular. Emitimos recibo e relatório para você solicitar reembolso ao seu plano de saúde, conforme as regras do seu contrato."],
- ["Qual é o valor da consulta?","Os valores e as condições de cada modalidade de atendimento são informados pelo WhatsApp, junto com os horários disponíveis. É só tocar em \"Agendar pelo WhatsApp\" que a equipe responde com tudo o que você precisa."],
- ["Quanto tempo dura a consulta?","A primeira consulta dura em média 50 minutos, para que haja tempo de ouvir sua história com calma."],
- ["O retorno está incluso?","Sim. O retorno para avaliação dos exames solicitados está incluso quando acontece em até 30 dias. Os detalhes são passados no agendamento pelo WhatsApp."]
-];
-var fl=document.getElementById("faqList");
-fl.innerHTML=FAQ.map(function(q,i){return '<div class="qa'+(i===0?' open':'')+'"><button type="button" aria-expanded="'+(i===0)+'"><span>'+esc(q[0])+'</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F4E8C" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button><div class="a"><div><p>'+esc(q[1])+'</p></div></div></div>';}).join("");
-fl.querySelectorAll(".qa").forEach(function(qa){qa.querySelector("button").onclick=function(){
- var o=!qa.classList.contains("open");
- fl.querySelectorAll(".qa").forEach(function(x){x.classList.remove("open");x.querySelector("button").setAttribute("aria-expanded","false");});
- if(o){qa.classList.add("open");qa.querySelector("button").setAttribute("aria-expanded","true");}
-};});
+// FAQ (acordeão; o conteúdo já está no HTML para buscadores e leitores de tela)
+var qas = document.querySelectorAll("#faqList .qa");
+qas.forEach(function(qa){
+ var b = qa.querySelector("button");
+ b.addEventListener("click", function(){
+  var o = !qa.classList.contains("open");
+  qas.forEach(function(x){x.classList.remove("open"); x.querySelector("button").setAttribute("aria-expanded","false");});
+  if (o) {qa.classList.add("open"); b.setAttribute("aria-expanded","true");}
+ });
+});
