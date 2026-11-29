@@ -44,14 +44,14 @@ function renderPlans(mode){
  var online=mode==="online", where=online?"Por videochamada segura":"No consultório no Centro de Fortaleza";
  var P=[
   {name:"Consulta inicial",short:"consulta",desc:"Para quem quer uma avaliação completa e um plano claro.",price:"R$ 600",unit:"por consulta",items:[where,"Consulta de 50 minutos","Análise dos exames que você já tem","Plano de cuidado por escrito + retorno em 30 dias",online?"Receitas e pedidos digitais":"Exame físico completo"]},
-  {name:"Acompanhamento 3 meses",short:"acompanhamento",feat:true,desc:"Para iniciar o tratamento com ajustes próximos. Economia de R$ 210 em relação às consultas avulsas.",price:"R$ 1.590",unit:"ou 3x de R$ 530",items:["Consulta inicial + 2 retornos",where,"Ajustes de medicação e metas","Dúvidas pelo WhatsApp entre as consultas",online?"Receitas e pedidos digitais":"Bioimpedância no consultório"]},
-  {name:"Acompanhamento 6 meses",short:"acompanhamento",desc:"Para tratamentos de longo prazo e manutenção. Economia de R$ 600 em relação às consultas avulsas.",price:"R$ 2.400",unit:"ou 3x de R$ 800",items:["Consulta inicial + 4 retornos",where,"Revisão periódica de exames","Dúvidas pelo WhatsApp entre as consultas","Relatório de evolução"]}
+  {name:"Acompanhamento 3 meses",short:"acompanhamento",feat:true,desc:"Para iniciar o tratamento com ajustes próximos.",save:"Economize R$ 210",price:"R$ 1.590",unit:"ou 3x de R$ 530",items:["Consulta inicial + 2 retornos",where,"Ajustes de medicação e metas","Dúvidas pelo WhatsApp entre as consultas",online?"Receitas e pedidos digitais":"Bioimpedância no consultório"]},
+  {name:"Acompanhamento 6 meses",short:"acompanhamento",desc:"Para tratamentos de longo prazo e manutenção.",save:"Economize R$ 600",price:"R$ 2.400",unit:"ou 3x de R$ 800",items:["Consulta inicial + 4 retornos",where,"Revisão periódica de exames","Dúvidas pelo WhatsApp entre as consultas","Relatório de evolução"]}
  ];
  plansEl.innerHTML=P.map(function(p){
   var ck=CK.replace("STROKE",p.feat?"#E9BC5C":"#1F4E8C");
   return '<div class="plan lift fade'+(p.feat?' feat':'')+'">'+(p.feat?'<span class="tag">MAIS ESCOLHIDO</span>':'')+
-   '<h3>'+esc(p.name)+'</h3><p class="d">'+esc(p.desc)+'</p><div class="price"><strong>'+esc(p.price)+'</strong><span class="u">'+esc(p.unit)+'</span></div>'+
-   '<a class="btn btn-p" href="'+waLink+'" target="_blank" rel="noopener">Agendar '+esc(p.short)+'</a><hr><ul>'+
+   '<h3>'+esc(p.name)+'</h3>'+(p.save?'<span class="save">'+esc(p.save)+' em relação às consultas avulsas</span>':'')+'<p class="d">'+esc(p.desc)+'</p><div class="price"><strong>'+esc(p.price)+'</strong><span class="u">'+esc(p.unit)+'</span></div>'+
+   '<a class="btn btn-p" href="'+waLink+'" target="_blank" rel="noopener">Agendar '+esc(p.short)+' <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><hr><ul>'+
    p.items.map(function(f){return '<li class="feat-li">'+ck+'<span>'+esc(f)+'</span></li>';}).join("")+'</ul></div>';
  }).join("");
 }
