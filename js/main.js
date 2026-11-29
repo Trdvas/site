@@ -69,7 +69,7 @@ tabs.forEach(function(b, i){
 var peso = document.getElementById("peso"), alt = document.getElementById("alt"), out = document.getElementById("imc"), lab = document.getElementById("imcL");
 function calc(){
  var kg = parseFloat(String(peso.value).replace(",", ".")), cm = parseFloat(String(alt.value).replace(",", "."));
- var txt = "Preencha os campos", bg = "#E9EEF5", fg = "#34445A", v = "—";
+ var txt = "Preencha os campos", bg = "#F1E8E6", fg = "#4E3A3F", v = "—";
  if (kg > 0 && kg <= 400 && cm >= 50 && cm <= 250) {
   var x = kg / Math.pow(cm / 100, 2); v = x.toFixed(1).replace(".", ",");
   if (x < 18.5) {txt = "Abaixo do peso"; bg = "#E4ECF7"; fg = "#1F4A7A";}
