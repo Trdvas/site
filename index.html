@@ -37,7 +37,9 @@ p{margin:0}
 header{position:sticky;top:0;z-index:20;background:rgba(247,249,252,.9);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
 header.scrolled{border-color:var(--line);box-shadow:0 6px 20px -16px rgba(0,0,0,.3)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;max-width:1200px;margin:0 auto}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand img{display:block}
+@media (max-width:380px){.brand .brand-name{height:28px!important}}
 .logo{width:40px;height:40px;border-radius:12px;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
 .brand small{display:block;font-size:12px;color:var(--muted)}
 .links{display:flex;gap:24px;font-size:15px;font-weight:500}
@@ -160,7 +162,7 @@ footer{border-top:1px solid var(--line);background:#fff}
 
 <header id="hdr">
  <div class="nav">
-  <a class="brand" href="#topo"><span class="logo">EC</span><span><strong style="font-size:17px">Dra. Ellen Caires</strong><small>Endocrinologia e Metabologia</small></span></a>
+  <a class="brand" href="#topo" aria-label="Dra. Ellen Caires, Endocrinologista – início"><img src="img/logo-monograma.svg" alt="" width="34" height="44" style="height:44px;width:auto"><img class="brand-name" src="img/logo-nome.svg" alt="Dra. Ellen Caires, Endocrinologista" width="182" height="35" style="height:35px;width:auto"></a>
   <nav class="links" id="links" aria-label="Principal">
    <a href="#sobre">Sobre</a><a href="#areas">Tratamentos</a><a href="#como">Como funciona</a><a href="#planos">Consultas</a><a href="#faq">Dúvidas</a>
   </nav>
@@ -278,7 +280,7 @@ footer{border-top:1px solid var(--line);background:#fff}
 
 <footer>
  <div class="wrap foot">
-  <div><strong>Dra. Ellen Caires</strong>Endocrinologia e Metabologia<br>CRM-CE [a informar] · RQE [a informar]</div>
+  <div><img src="img/logo-completa.svg" alt="Dra. Ellen Caires, Endocrinologista" width="224" height="100" loading="lazy" style="display:block;height:100px;width:auto;margin-bottom:12px">CRM-CE [a informar] · RQE [a informar]</div>
   <div><strong>Consultório</strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Costa+Barros+833+Centro+Fortaleza+CE+60160-280" target="_blank" rel="noopener">Rua Costa Barros, 833 – Centro<br>Fortaleza – CE, 60160-280</a><br>Atendimento por agendamento</div>
   <div><strong>Contato</strong>WhatsApp e telefone: <a class="js-wa" href="#" target="_blank" rel="noopener">(85) 98811-0125</a><br><a href="#topo">Voltar ao topo</a></div>
  </div>
